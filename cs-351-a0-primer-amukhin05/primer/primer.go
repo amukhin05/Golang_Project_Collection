@@ -1,9 +1,6 @@
 // Package primer provides practice exercises to get you started with Go programming.
 package primer
 
-// NOTE TO GRADER: completed in two commits due to the simplicity of functions 2-4.
-// The discussion section really helped esp. with mutex :)
-
 import (
 	"bufio"
 	"math"
